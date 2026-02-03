@@ -89,7 +89,7 @@ function W_best = pso_beam_adaptive(Aq, PdM, alpha, nParticles, maxIter)
                 c2 = c2 + delta;         % Increase c2
         end
 
-        % Giới hạn c1, c2 trong [1.5, 2.5] như paper gợi ý
+        % Giới hạn c1, c2 trong [1.5, 2.5]
         c1 = min(max(c1, 1.5), 2.5);
         c2 = min(max(c2, 1.5), 2.5);
 
